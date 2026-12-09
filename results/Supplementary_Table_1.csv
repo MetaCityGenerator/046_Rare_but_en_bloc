@@ -1,0 +1,72 @@
+region,rank_in_region,city,country,ghsl_uc_id,pop2025_M,core_centre,centre_rule,centre_lon,centre_lat,selected,exclusion_reason,built2016_km2,unstable_share,s1_coverage,core_pop2015,s1_confirmation,removal_pct_yr_lo,removal_pct_yr_mid,removal_pct_yr_hi,residents_affected_yr_mid,per1000_yr_lo,per1000_yr_mid,per1000_yr_hi,rate_ratio_informal_other_area
+Sub-Saharan Africa,1,Lagos,Nigeria,2125,12.85,Lagos,name,3.3947,6.4541,True,,72.6,0.04,1.0,2948255.0,0.297,0.281,0.321,0.372,3681.0,1.051,1.249,1.504,0.272
+Sub-Saharan Africa,2,Kinshasa,Democratic Republic of the Congo,3209,12.54,Kinshasa,name,15.3136,-4.3276,True,,76.0,0.052,0.96,6927065.0,0.275,0.091,0.103,0.12,2038.0,0.261,0.294,0.337,0.081
+Sub-Saharan Africa,3,Luanda,Angola,3050,10.73,Luanda,name,13.2343,-8.8368,True,,103.6,0.056,0.75,3881389.0,0.457,0.165,0.189,0.219,3205.0,0.719,0.826,0.963,0.087
+Sub-Saharan Africa,4,Dar es Salaam,Tanzania,5222,8.37,Dar es Salaam,name,39.2695,-6.8235,True,,74.3,0.014,1.0,3483026.0,0.418,0.169,0.193,0.224,2044.0,0.525,0.587,0.666,0.177
+Sub-Saharan Africa,5,Johannesburg,South Africa,3673,8.33,Johannesburg,name,28.0436,-26.2023,True,,95.5,0.012,1.0,1252510.0,0.386,0.11,0.125,0.145,288.0,0.188,0.23,0.286,0.297
+Sub-Saharan Africa,6,Addis Ababa,Ethiopia,5134,7.05,Addis Ababa,name,38.7469,9.025,True,,79.5,0.031,1.0,3746897.0,0.213,0.104,0.118,0.137,1742.0,0.401,0.465,0.548,0.13
+Sub-Saharan Africa,7,Abidjan,Côte d'Ivoire,1675,6.25,Abidjan,name,-4.0017,5.3544,True,,79.4,0.076,1.0,3399074.0,0.483,0.447,0.511,0.593,8181.0,2.164,2.407,2.718,0.811
+Sub-Saharan Africa,8,Nairobi,Kenya,4808,6.02,Nairobi,name,36.8167,-1.2833,True,,64.2,0.029,0.91,3376059.0,0.489,0.493,0.563,0.653,9740.0,2.737,2.885,3.067,1.63
+Sub-Saharan Africa,9,Accra,Ghana,1910,5.45,Accra,name,-0.1969,5.556,True,,82.8,0.022,1.0,2397749.0,0.349,0.166,0.19,0.22,1914.0,0.716,0.798,0.903,0.067
+Sub-Saharan Africa,10,Yaounde,Cameroon,2961,5.31,Yaoundé,name,11.5167,3.8667,True,,57.5,0.032,1.0,3447132.0,0.265,0.061,0.069,0.08,583.0,0.148,0.169,0.196,0.101
+Sub-Saharan Africa,11,Kano,Nigeria,2717,5.03,Kano,name,8.5167,12.0001,False,not needed,81.7,0.016,1.0,,,,,,,,,,
+Sub-Saharan Africa,12,Kumasi,Ghana,1785,4.93,Kumasi,name,-1.6244,6.6885,False,not needed,75.8,0.033,1.0,,,,,,,,,,
+North Africa,1,Cairo,Egypt,3902,25.02,Cairo,name,31.2497,30.0626,True,,167.3,0.012,1.0,13327192.0,0.385,0.325,0.381,0.447,21918.0,1.394,1.645,1.949,0.565
+North Africa,2,Alexandria,Egypt,3751,7.34,Alexandria,name,29.9158,31.2018,True,,47.9,0.022,1.0,3804318.0,0.406,0.639,0.748,0.88,11428.0,2.544,3.004,3.562,0.361
+North Africa,3,Khartoum,Sudan,4335,6.27,Khartoum,name,32.5324,15.5518,True,,74.3,0.014,0.88,2094955.0,0.392,0.105,0.123,0.144,579.0,0.231,0.276,0.331,0.122
+North Africa,4,Casablanca,Morocco,1575,4.54,Casablanca,name,-7.6114,33.5883,False,built area 2016 0.0 km2 <= 20,0.0,0.0,0.8,,,,,,,,,,
+North Africa,5,Algiers,Algeria,2095,4.1,Algiers,name,3.0875,36.7323,True,,59.2,0.021,1.0,2188110.0,0.47,0.414,0.484,0.57,2929.0,1.169,1.339,1.538,0.318
+North Africa,6,Luxor,Egypt,4243,3.0,Luxor,name,32.6421,25.6989,False,built area 2016 17.2 km2 <= 20,17.2,0.008,1.0,,,,,,,,,,
+North Africa,7,Tunis,Tunisia,2767,2.58,Tunis,name,10.1658,36.819,True,,78.8,0.008,1.0,1719568.0,0.248,0.034,0.04,0.046,173.0,0.083,0.101,0.123,0.072
+North Africa,8,Rabat,Morocco,1595,2.14,Rabat,name,-6.8326,34.0132,False,built area 2016 0.0 km2 <= 20,0.0,0.0,1.0,,,,,,,,,,
+North Africa,9,Faiyum,Egypt,3862,1.68,Al Fayyum,largest,30.8418,29.31,True,,27.5,0.015,1.0,1250512.0,0.122,0.005,0.006,0.007,23.0,0.016,0.018,0.021,0.009
+North Africa,10,Mansoura,Egypt,3927,1.45,Al Mansurah,name,31.3807,31.0364,True,,37.2,0.014,1.0,1593297.0,0.298,0.088,0.103,0.121,768.0,0.42,0.482,0.555,0.009
+North Africa,11,Fez,Morocco,1664,1.44,Fes,name,-5.0003,34.0331,False,built area 2016 0.0 km2 <= 20,0.0,0.0,0.57,,,,,,,,,,
+North Africa,12,Tangier,Morocco,1635,1.34,Tangier,name,-5.7998,35.7673,False,built area 2016 0.0 km2 <= 20,0.0,0.0,1.0,,,,,,,,,,
+North Africa,13,Naj al Madamud,Egypt,4238,1.33,pop-weighted centroid,centroid,32.6731,25.674,False,built area 2016 15.4 km2 <= 20,15.4,0.01,1.0,,,,,,,,,,
+North Africa,14,Oran,Algeria,1890,1.25,Oran,name,-0.6359,35.6991,True,,40.2,0.037,1.0,1131707.0,0.442,0.377,0.441,0.519,1306.0,0.997,1.154,1.341,0.177
+North Africa,15,Al-Zaqaziq,Egypt,3968,1.23,Zagazig,largest,31.502,30.5877,True,,37.1,0.007,1.0,1503226.0,0.182,0.042,0.049,0.058,385.0,0.24,0.256,0.272,0.114
+North Africa,16,Tripoli,Libya,2971,1.19,Tripoli,name,13.1873,32.8874,False,built area 2016 0.0 km2 <= 20,0.0,0.0,1.0,,,,,,,,,,
+North Africa,17,Agadir,Morocco,1544,1.11,Agadir,name,-9.5982,30.4202,False,built area 2016 0.0 km2 <= 20,0.0,0.0,1.0,,,,,,,,,,
+North Africa,18,Sohag,Egypt,4104,1.09,Sohag,name,31.6948,26.557,True,,28.4,0.007,1.0,1251783.0,0.3,0.056,0.065,0.077,320.0,0.22,0.255,0.297,0.035
+North Africa,19,El Mahalla El Kubra,Egypt,3889,1.09,Al Maḩallah al Kubrá,name,31.1669,30.9706,False,not needed,36.5,0.017,0.01,,,,,,,,,,
+North Africa,20,Marrakesh,Morocco,1570,1.08,Marrakesh,name,-7.9999,31.6342,False,not needed,0.0,0.0,0.98,,,,,,,,,,
+North Africa,21,Asyut,Egypt,4027,0.98,Assiut,name,31.1837,27.181,False,not needed,26.5,0.009,1.0,,,,,,,,,,
+North Africa,22,Tanta,Egypt,3869,0.98,Tanta,name,31.0019,30.7885,False,not needed,34.0,0.013,0.55,,,,,,,,,,
+South Asia,1,Delhi [New Delhi],India,6955,32.41,Delhi,name,77.2315,28.6519,True,,124.6,0.011,1.0,9216135.0,0.189,0.086,0.1,0.131,2265.0,0.208,0.246,0.329,0.091
+South Asia,2,Dhaka,Bangladesh,9872,30.9,Dhaka,name,90.4074,23.7104,True,,78.8,0.038,1.0,9916955.0,0.233,0.185,0.214,0.28,8184.0,0.711,0.825,1.086,0.747
+South Asia,3,Mumbai,India,6845,24.36,Mumbai,name,72.8826,19.0728,True,,58.1,0.032,1.0,8269316.0,0.24,0.454,0.525,0.688,14292.0,1.489,1.728,2.276,0.517
+South Asia,4,Kolkata,India,9691,23.86,Kolkata,name,88.363,22.5626,True,,143.3,0.01,1.0,11747355.0,0.328,0.132,0.152,0.2,6032.0,0.442,0.514,0.677,0.13
+South Asia,5,Karachi,Pakistan,6169,20.67,Karachi,name,67.0104,24.8608,True,,121.4,0.013,1.0,9629714.0,0.265,0.17,0.196,0.257,9378.0,0.842,0.974,1.278,0.154
+South Asia,6,Lahore,Pakistan,6473,14.47,Lahore,name,74.3507,31.558,True,,138.8,0.014,0.65,6763828.0,0.243,0.096,0.111,0.145,3571.0,0.461,0.528,0.686,0.195
+South Asia,7,Bengaluru,India,8050,14.37,Bengaluru,name,77.5937,12.9719,True,,154.5,0.015,1.0,7763197.0,0.308,0.148,0.171,0.224,5707.0,0.637,0.735,0.962,0.165
+South Asia,8,Tehran,Iran,5737,13.4,Tehran,name,51.4215,35.6944,False,built area 2016 0.0 km2 <= 20,0.0,0.0,1.0,,,,,,,,,,
+South Asia,9,Chennai,India,8675,11.27,Chennai,name,80.2785,13.0878,True,,84.9,0.019,1.0,4803434.0,0.317,0.191,0.221,0.289,4655.0,0.836,0.969,1.274,0.08
+South Asia,10,Hyderabad,India,8005,9.4,Hyderabad,name,78.4564,17.384,True,,137.0,0.018,1.0,5203326.0,0.303,0.137,0.158,0.208,3374.0,0.567,0.649,0.841,0.222
+South Asia,11,Ahmedabad,India,6651,7.89,Ahmedabad,name,72.5873,23.0258,False,Sentinel-1 coverage 0.19 < 0.5,116.2,0.019,0.19,,,,,,,,,,
+South Asia,12,Surat,India,6728,6.99,Surat,name,72.8302,21.1959,True,,68.7,0.025,1.0,4342314.0,0.269,0.197,0.228,0.298,4916.0,1.028,1.132,1.411,
+South Asia,13,Pune,India,7041,6.84,Pune,name,73.8554,18.5196,False,not needed,71.8,0.028,1.0,,,,,,,,,,
+Southeast Asia,1,Jakarta,Indonesia,11862,41.33,Jakarta,name,106.8451,-6.2146,True,,226.8,0.023,1.0,6760232.0,0.319,0.153,0.19,0.243,6590.0,0.772,0.975,1.267,0.152
+Southeast Asia,2,Quezon City [Manila],Philippines,12829,24.85,Quezon City,name,121.0509,14.6488,True,,191.1,0.017,1.0,8576215.0,0.315,0.203,0.253,0.324,9289.0,0.861,1.083,1.403,0.265
+Southeast Asia,3,Bangkok,Thailand,10715,18.6,Bangkok,name,100.5014,13.754,True,,171.5,0.023,1.0,4608916.0,0.383,0.43,0.535,0.685,12459.0,2.151,2.703,3.498,0.111
+Southeast Asia,4,Ho Chi Minh City,Vietnam,11800,14.52,Ho Chi Minh City,name,106.6296,10.823,True,,160.1,0.019,1.0,6413365.0,0.413,0.251,0.312,0.399,10755.0,1.325,1.677,2.185,0.102
+Southeast Asia,5,Bandung,Indonesia,12044,8.68,Bandung,name,107.6069,-6.9222,True,,152.6,0.016,1.0,5183696.0,0.155,0.024,0.03,0.038,812.0,0.128,0.157,0.198,0.517
+Southeast Asia,6,Surabaya,Indonesia,12610,8.59,Surabaya,name,112.7508,-7.2492,True,,119.1,0.011,1.0,2621645.0,0.33,0.095,0.119,0.152,1632.0,0.507,0.622,0.786,0.015
+Southeast Asia,7,Kuala Lumpur,Malaysia,11139,8.42,Kuala Lumpur,name,101.6865,3.1412,True,,116.1,0.018,1.0,3098817.0,0.402,0.35,0.435,0.557,3856.0,0.978,1.244,1.63,
+Southeast Asia,8,Yangon,Myanmar,10248,6.21,Yangon,name,96.1561,16.8053,False,built area 2016 0.0 km2 <= 20,0.0,0.0,1.0,,,,,,,,,,
+Southeast Asia,9,Hanoi,Vietnam,11136,5.26,Hanoi,name,105.8412,21.0245,True,,99.4,0.026,1.0,3403904.0,0.418,0.406,0.505,0.647,6770.0,1.563,1.989,2.605,0.148
+Southeast Asia,10,Yogyakarta,Indonesia,12394,4.97,Yogyakarta,name,110.3647,-7.8014,True,,105.2,0.013,1.0,1869958.0,0.302,0.069,0.085,0.109,583.0,0.255,0.312,0.392,0.078
+Southeast Asia,11,Medan,Indonesia,10692,4.52,Medan,name,98.6667,3.5833,True,,134.2,0.019,1.0,2803754.0,0.336,0.125,0.155,0.198,1978.0,0.563,0.705,0.911,
+Southeast Asia,12,Semarang,Indonesia,12384,3.54,Semarang,name,110.4208,-6.9931,False,not needed,88.9,0.019,1.0,,,,,,,,,,
+Latin America,1,São Paulo,Brazil,1303,19.23,São Paulo,name,-46.6361,-23.5475,True,,209.2,0.009,1.0,4583926.0,0.383,0.213,0.242,0.306,3800.0,0.718,0.829,1.063,0.009
+Latin America,2,Mexico City,Mexico,154,17.6,Mexico City,name,-99.1277,19.4285,True,,198.9,0.007,1.0,5340848.0,0.181,0.035,0.04,0.05,811.0,0.136,0.152,0.188,0.053
+Latin America,3,Buenos Aires,Argentina,1105,13.73,Buenos Aires,name,-58.3772,-34.6131,True,,110.8,0.004,1.0,2957325.0,0.38,0.114,0.13,0.164,1373.0,0.408,0.464,0.587,0.0
+Latin America,4,Bogota,Colombia,621,10.35,Bogotá,name,-74.0817,4.6097,True,,102.1,0.016,1.0,5279598.0,0.365,0.27,0.307,0.388,6729.0,1.116,1.275,1.618,0.042
+Latin America,5,Rio de Janeiro,Brazil,1361,10.28,Rio de Janeiro,name,-43.1822,-22.9064,True,,69.3,0.009,0.88,2466178.0,0.322,0.177,0.201,0.254,916.0,0.33,0.372,0.465,0.021
+Latin America,6,Lima,Peru,528,10.16,Lima,name,-77.0282,-12.0432,False,unstable share 0.182 >= 0.08,98.8,0.182,1.0,,,,,,,,,,
+Latin America,7,Santo Domingo,Dominican Republic,816,4.61,Santo Domingo,name,-69.8923,18.4719,True,,71.0,0.023,0.64,2591302.0,0.16,0.05,0.057,0.072,571.0,0.194,0.22,0.278,0.109
+Latin America,8,Belo Horizonte,Brazil,1346,4.37,Belo Horizonte,name,-43.9378,-19.9208,True,,123.4,0.006,1.0,2385039.0,0.36,0.091,0.103,0.13,682.0,0.247,0.286,0.368,0.1
+Latin America,9,Guadalajara,Mexico,88,4.14,Guadalajara,name,-103.3475,20.6774,True,,153.4,0.008,1.0,3131547.0,0.286,0.065,0.074,0.094,523.0,0.143,0.167,0.217,0.042
+Latin America,10,Monterrey,Mexico,200,3.99,Monterrey,name,-100.3172,25.6843,True,,127.0,0.011,1.0,1844377.0,0.349,0.124,0.141,0.178,856.0,0.435,0.464,0.549,
+Latin America,11,Recife,Brazil,1445,3.83,Recife,name,-34.8811,-8.0539,True,,89.7,0.008,0.97,2180784.0,0.318,0.121,0.137,0.173,974.0,0.386,0.447,0.574,0.038
+Latin America,12,Fortaleza,Brazil,1406,3.32,Fortaleza,name,-38.5431,-3.7172,False,not needed,95.8,0.009,1.0,,,,,,,,,,

@@ -1,0 +1,51 @@
+slug,city,country,region,rank_in_region,ghsl_uc_id,centre_lon,centre_lat,csmd_country
+lagos,Lagos,Nigeria,Sub-Saharan Africa,1,2125,3.3947,6.4541,nigeria
+kinshasa,Kinshasa,Democratic Republic of the Congo,Sub-Saharan Africa,2,3209,15.3136,-4.3276,democratic_republic_of_the_congo
+luanda,Luanda,Angola,Sub-Saharan Africa,3,3050,13.2343,-8.8368,angola
+dar_es_salaam,Dar es Salaam,Tanzania,Sub-Saharan Africa,4,5222,39.2695,-6.8235,tanzania
+johannesburg,Johannesburg,South Africa,Sub-Saharan Africa,5,3673,28.0436,-26.2023,south_africa
+addis_ababa,Addis Ababa,Ethiopia,Sub-Saharan Africa,6,5134,38.7469,9.025,ethiopia
+abidjan,Abidjan,Côte d'Ivoire,Sub-Saharan Africa,7,1675,-4.0017,5.3544,cote_d_ivoire
+nairobi,Nairobi,Kenya,Sub-Saharan Africa,8,4808,36.8167,-1.2833,kenya
+accra,Accra,Ghana,Sub-Saharan Africa,9,1910,-0.1969,5.556,ghana
+yaounde,Yaounde,Cameroon,Sub-Saharan Africa,10,2961,11.5167,3.8667,cameroon
+cairo,Cairo,Egypt,North Africa,1,3902,31.2497,30.0626,egypt
+alexandria,Alexandria,Egypt,North Africa,2,3751,29.9158,31.2018,egypt
+khartoum,Khartoum,Sudan,North Africa,3,4335,32.5324,15.5518,sudan
+algiers,Algiers,Algeria,North Africa,5,2095,3.0875,36.7323,algeria
+tunis,Tunis,Tunisia,North Africa,7,2767,10.1658,36.819,tunisia
+faiyum,Faiyum,Egypt,North Africa,9,3862,30.8418,29.31,egypt
+mansoura,Mansoura,Egypt,North Africa,10,3927,31.3807,31.0364,egypt
+oran,Oran,Algeria,North Africa,14,1890,-0.6359,35.6991,algeria
+al_zaqaziq,Al-Zaqaziq,Egypt,North Africa,15,3968,31.502,30.5877,egypt
+sohag,Sohag,Egypt,North Africa,18,4104,31.6948,26.557,egypt
+delhi_new_delhi,Delhi [New Delhi],India,South Asia,1,6955,77.2315,28.6519,india
+dhaka,Dhaka,Bangladesh,South Asia,2,9872,90.4074,23.7104,bangladesh
+mumbai,Mumbai,India,South Asia,3,6845,72.8826,19.0728,india
+kolkata,Kolkata,India,South Asia,4,9691,88.363,22.5626,india
+karachi,Karachi,Pakistan,South Asia,5,6169,67.0104,24.8608,pakistan
+lahore,Lahore,Pakistan,South Asia,6,6473,74.3507,31.558,pakistan
+bengaluru,Bengaluru,India,South Asia,7,8050,77.5937,12.9719,india
+chennai,Chennai,India,South Asia,9,8675,80.2785,13.0878,india
+hyderabad,Hyderabad,India,South Asia,10,8005,78.4564,17.384,india
+surat,Surat,India,South Asia,12,6728,72.8302,21.1959,india
+jakarta,Jakarta,Indonesia,Southeast Asia,1,11862,106.8451,-6.2146,indonesia
+quezon_city_manila,Quezon City [Manila],Philippines,Southeast Asia,2,12829,121.0509,14.6488,philippines
+bangkok,Bangkok,Thailand,Southeast Asia,3,10715,100.5014,13.754,thailand
+ho_chi_minh_city,Ho Chi Minh City,Vietnam,Southeast Asia,4,11800,106.6296,10.823,vietnam
+bandung,Bandung,Indonesia,Southeast Asia,5,12044,107.6069,-6.9222,indonesia
+surabaya,Surabaya,Indonesia,Southeast Asia,6,12610,112.7508,-7.2492,indonesia
+kuala_lumpur,Kuala Lumpur,Malaysia,Southeast Asia,7,11139,101.6865,3.1412,malaysia
+hanoi,Hanoi,Vietnam,Southeast Asia,9,11136,105.8412,21.0245,vietnam
+yogyakarta,Yogyakarta,Indonesia,Southeast Asia,10,12394,110.3647,-7.8014,indonesia
+medan,Medan,Indonesia,Southeast Asia,11,10692,98.6667,3.5833,indonesia
+sao_paulo,São Paulo,Brazil,Latin America,1,1303,-46.6361,-23.5475,brazil
+mexico_city,Mexico City,Mexico,Latin America,2,154,-99.1277,19.4285,mexico
+buenos_aires,Buenos Aires,Argentina,Latin America,3,1105,-58.3772,-34.6131,argentina
+bogota,Bogota,Colombia,Latin America,4,621,-74.0817,4.6097,colombia
+rio_de_janeiro,Rio de Janeiro,Brazil,Latin America,5,1361,-43.1822,-22.9064,brazil
+santo_domingo,Santo Domingo,Dominican Republic,Latin America,7,816,-69.8923,18.4719,dominican_republic
+belo_horizonte,Belo Horizonte,Brazil,Latin America,8,1346,-43.9378,-19.9208,brazil
+guadalajara,Guadalajara,Mexico,Latin America,9,88,-103.3475,20.6774,mexico
+monterrey,Monterrey,Mexico,Latin America,10,200,-100.3172,25.6843,mexico
+recife,Recife,Brazil,Latin America,11,1445,-34.8811,-8.0539,brazil

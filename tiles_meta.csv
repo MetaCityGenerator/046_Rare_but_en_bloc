@@ -1,0 +1,51 @@
+city,urban_centre,uc_area_km2,n_eligible,n_sampled,expand
+lagos,Lagos,1187.2878270586696,11,4,2.75
+kinshasa,Kinshasa,380.1738511303399,3,3,1.0
+luanda,Luanda,766.1332928336724,6,4,1.5
+dar_es_salaam,Dar es Salaam,655.1897048368394,5,4,1.25
+johannesburg,Johannesburg,1630.4341362252956,16,4,4.0
+addis_ababa,Addis Ababa,389.19849878525,2,2,1.0
+abidjan,Abidjan,427.95326235469025,1,1,1.0
+nairobi,Nairobi,334.96436782610004,2,2,1.0
+accra,Accra,841.756740732135,9,4,2.25
+yaounde,Yaounde,249.61985798236384,0,0,0.0
+cairo,Cairo,1579.522699553223,16,4,4.0
+alexandria,Alexandria,596.8092262288276,5,4,1.25
+khartoum,Khartoum,745.1574757505937,6,4,1.5
+algiers,Algiers,725.0290505805411,6,4,1.5
+tunis,Tunis,416.98440037901315,1,1,1.0
+faiyum,Faiyum,363.84944279751846,3,3,1.0
+mansoura,Mansoura,119.59185539385517,0,0,0.0
+oran,Oran,156.71751812754738,0,0,0.0
+al_zaqaziq,Al-Zaqaziq‎,107.61921457010634,0,0,0.0
+sohag,Sohag,187.16987364547037,0,0,0.0
+delhi_new_delhi,Delhi [New Delhi],2465.8748602947353,27,4,6.75
+dhaka,Dhaka,3236.327122461089,37,4,9.25
+mumbai,Mumbai,1071.682823457079,13,4,3.25
+kolkata,Kolkata,2802.6401123066994,30,4,7.5
+karachi,Karachi,749.7970444893527,6,4,1.5
+lahore,Lahore,951.4452875321614,9,4,2.25
+bengaluru,Bengaluru,624.9257744636535,3,3,1.0
+chennai,Chennai,933.7767614860325,9,4,2.25
+hyderabad,Hyderabad,870.0696155385243,6,4,1.5
+surat,Surat,225.99609789206445,1,1,1.0
+jakarta,Jakarta,4977.594884406791,60,4,15.0
+quezon_city_manila,Quezon City [Manila],2018.7723762482403,22,4,5.5
+bangkok,Bangkok,2552.4719258848345,25,4,6.25
+ho_chi_minh_city,Ho Chi Minh City,1457.9721971180477,13,4,3.25
+bandung,Bandung,1008.7324885989835,8,4,2.0
+surabaya,Surabaya,1739.7586271597738,21,4,5.25
+kuala_lumpur,Kuala Lumpur,1320.895334562082,12,4,3.0
+hanoi,Hanoi,1088.8896038369917,10,4,2.5
+yogyakarta,Yogyakarta,1543.8156211493836,14,4,3.5
+medan,Medan,733.5317272924829,6,4,1.5
+sao_paulo,São Paulo,1995.5799598433146,19,4,4.75
+mexico_city,Mexico City,2101.302639017084,21,4,5.25
+buenos_aires,Buenos Aires,1961.720293679916,21,4,5.25
+bogota,Bogota,534.143468437873,4,4,1.0
+rio_de_janeiro,Rio de Janeiro,1360.3944674519387,16,4,4.0
+santo_domingo,Santo Domingo,511.9492526683038,4,4,1.0
+belo_horizonte,Belo Horizonte,588.6353279146596,5,4,1.25
+guadalajara,Guadalajara,588.9711672672912,3,3,1.0
+monterrey,Monterrey,663.9476170375882,4,4,1.0
+recife,Recife,474.0780605227664,5,4,1.25

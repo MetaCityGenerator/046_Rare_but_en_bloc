@@ -1,0 +1,65 @@
+# Settings for the Rare-but-en-bloc pipeline. Paths are relative to the repository root.
+data_dir: data            # raw downloads and per-city arrays (large; not committed)
+results_dir: results      # summary tables (committed)
+cities_file: cities.csv
+tiles_file: tiles.csv          # peripheral tiles (rbeb.periphery.make_tiles)
+
+periphery:
+  tile_half_m: 5000       # 10 x 10 km tiles on a grid aligned with the core (core = central 2 x 2 tiles)
+  min_cover: 0.3          # eligible: >= 30% covered by the urban centre's CSMD segments, outside the core
+  max_per_city: 4         # tiles drawn at random per city
+  seed: 42
+
+grid:
+  core_half_m: 10000      # 20 x 20 km core
+  obt_res_m: 6.25         # Open Buildings read at 6.25 m (COG overview)
+  cell_k: 4               # 4 x 6.25 m = 25 m cells
+  years: [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023]
+
+detection:
+  hyst_hi: 0.5            # built when coverage >= 0.5
+  hyst_lo: 0.15           # empty when coverage <= 0.15
+  removal_years: [2018, 2019, 2020, 2021, 2022]
+  n_years_rate: 5
+
+s1:
+  per_year: 12            # scenes per year (evenly spaced), one relative orbit
+  search_box_m: 30000     # STAC search box from the core's NW corner (as used for the published numbers)
+  stable_sample: 20000
+s2:
+  per_year: 10
+  max_cloud: 40
+
+correction:
+  r_sens: {lo: 0.8, mid: 0.65, hi: 0.5}   # Sentinel-1 sensitivity on true removals
+  q:      {lo: 2.0, mid: 1.0, hi: 0.5}    # reference percentile paired with each bound
+  recall_floor: 0.05
+  min_ref_cells_region: 150               # else fall back to all regions
+  size_shift_cells: 40                    # 1 km shift for the size-recall null
+
+events:
+  size_bins_cells: [1, 2, 4, 8, 16, 32, 64, 128, 1000000]
+  class_edges_ha: [1, 5]                  # small < 1 ha, medium 1-5 ha, large >= 5 ha
+  corridor_min_cells: 8
+  corridor_elongation: 4
+  size_recall_by_zone: false             # size-dependent recall pooled over cores and tiles
+
+labels:
+  windows: [5, 11, 21]                    # 125, 275, 525 m
+  per_class_train: 4000
+
+covariates:
+  overture_release: 2026-10-21.0
+  near_m: [50, 100, 250]
+
+csmd:
+  zenodo_record: 20486977
+  file: predictions.zip
+
+bootstrap:
+  n: 2000
+  seed: 0
+
+download:
+  threads: 6
+  city_workers: 2          # cities downloaded in parallel by run_all

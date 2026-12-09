@@ -1,0 +1,7 @@
+# raw downloads and per-city arrays (tens of GB); regenerate with run.py
+data/
+*.part
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env

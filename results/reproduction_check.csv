@@ -1,0 +1,24 @@
+metric,description,manuscript,reproduced,ci
+whole|rate_pct_yr_typed_mid,"removal rate, whole urban centres (%/yr)",0.19,0.22266374208839618,0.18-0.27
+rate_pct_yr_typed_mid,"removal rate, cores (%/yr)",0.21,0.21053957257570874,0.18-0.25
+whole|people_yr_typed_mid,residents of removed buildings per year,314000.0,348934.213892614,245668.47-497201.07
+whole|per1000_yr_typed_mid,"per 1,000 residents per year",1.32,1.4629285011830526,1.21-1.77
+periphery_over_core_rate,periphery / core removal rate per built area,0.9,1.0932402654105087,0.84-1.41
+whole|RR_area_mid,"rate ratio informal / other, per built area, whole",0.33,0.3138682562592195,0.23-0.46
+whole|RR_people_mid,"rate ratio per resident, whole",0.47,0.47048464248429533,0.34-0.68
+RR_area_mid,"rate ratio per built area, cores",0.37,0.3825780007277695,0.27-0.57
+periphery|RR_area_mid,"rate ratio per built area, periphery",0.24,0.22828365490017716,0.08-0.40
+whole|share_people_inf_mid,share of affected residents in informal settlements,0.15,0.14738310545974684,0.10-0.23
+whole|per1000_yr_inf_mid,"informal residents affected per 1,000 per year",0.7,0.8024546997869558,0.55-1.17
+whole|per1000_yr_oth_mid,"other residents affected per 1,000 per year",1.5,1.7055916969994225,1.40-2.11
+whole|area_share_inf_ge1ha_mid,"share of removed area in events >= 1 ha, informal",0.31,0.2184240897664403,0.09-0.39
+whole|area_share_oth_ge1ha_mid,"same, other",0.08,0.0702399058216618,0.05-0.11
+whole|area_share_inf_ge5ha_mid,"share in events >= 5 ha, informal",0.17,0.11667787494644302,0.02-0.23
+whole|area_share_oth_ge5ha_mid,"same, other",0.02,0.005125945594739234,0.00-0.01
+whole|corridor_area_share_inf_mid,"share of removed area in corridors, informal",0.11,0.06230014792691241,0.02-0.11
+whole|corridor_area_share_oth_mid,"same, other",0.03,0.017575628404070075,0.01-0.03
+alpha_inf_xmin8,"tail exponent, informal (s_min 8, recall-corrected)",2.1,2.2012453698302408,
+alpha_oth_xmin8,"tail exponent, other",3.1,3.147833624581301,
+recall_cores_mid,"recall of the building maps, cores",0.43,0.42006661435521686,
+recall_periphery_mid,"recall, periphery",0.33,0.3344694167485278,
+median_loco_auc,"classifier, median leave-one-city-out AUC",0.82,0.8275482542400621,
