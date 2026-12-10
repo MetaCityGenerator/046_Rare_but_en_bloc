@@ -39,7 +39,7 @@ cities.csv            the 50 cities; tiles.csv / tiles_meta.csv: the 163 sampled
 rbeb/                 the analysis package (one module per stage, listed below)
 figures/              one script per figure; figures/out/ holds the figures of the paper
 results/              every number reported in the paper, as tables
-reference/            Supplementary Table 1 of the first submission, used by the reproduction check
+reference/            the 71 candidate cities and how they were selected; builds Supplementary Table 1 and checks reproduction
 ```
 
 | Module | Stage |
