@@ -46,7 +46,7 @@ def ready(slug, files):
 
 
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument('stage', choices=['download', 'detect', 'labels', 'analyse', 'extras', 'figures', 'all', 'tiles'])
+    ap = argparse.ArgumentParser(); ap.add_argument('stage', choices=['download', 'detect', 'labels', 'analyse', 'extras', 'figures', 'all', 'tiles', 'release'])
     ap.add_argument('--only', default='aftermath,location,checks,cycles,lca', help='extras to run')
     ap.add_argument('--cities', default='all'); ap.add_argument('--steps', default=','.join(DL_STEPS))
     ap.add_argument('--workers', type=int, default=cfg()['download']['city_workers']); ap.add_argument('--nboot', type=int, default=None)
@@ -60,6 +60,9 @@ def main():
     if a.stage == 'tiles':
         from rbeb.periphery import make_tiles
         make_tiles(); return
+    if a.stage == 'release':                                   # files for the GitHub release (after 'all')
+        from rbeb.release import run as release
+        release(); return
 
     if a.stage in ('download', 'all'):
         from rbeb.download import csmd_zip
