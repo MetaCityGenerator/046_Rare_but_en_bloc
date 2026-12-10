@@ -106,10 +106,6 @@ version-controlled.
 | `location_model.json`, `aftermath_summary.json` | Location model and aftermath |
 | `documented_clearances.csv`, `ibge_check.json` | Checks of the labels |
 
-## Citation
-
-If you use this code or data, please cite the paper (full reference to follow) and this repository.
-
 ## Licence
 
 Code: MIT Licence (see `LICENSE`). Data in the release: CC BY 4.0. The input datasets keep their own licences.
