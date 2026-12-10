@@ -2,8 +2,6 @@
 
 **Building removal in informal settlements of Global South cities**
 
-Xuhui Lin, Shuwen Sailer-Zhou, Luge Wen, Stephen Law, Xiaoan Ma, Yulin Chen, Tao Yang
-
 This repository holds the code, results and figures of the paper *Rare but en bloc: building removal in informal
 settlements of Global South cities* (manuscript submitted, 2026). One command runs the whole analysis, from
 downloading open satellite data to drawing every figure in the paper.
@@ -59,11 +57,11 @@ reference/            Supplementary Table 1 of the first submission, used by the
 
 ## Data release
 
-The [release v1.0](https://github.com/MetaCityGenerator/046_Rare_but_en_bloc/releases/tag/v1.0) of this repository holds the detailed outputs:
+The [release v1.0](../../releases/tag/v1.0) of this repository holds the detailed outputs:
 
 | File | Content |
 |---|---|
-| `rbeb_maps_v1.0.zip` | One GeoTIFF per city core and peripheral tile (25-m cells): removal year, Sentinel-1 confirmation, informal-settlement label and probability, removal event |
+| `rbeb_maps_v1.0_<region>.zip` (five files, one per region) | One GeoTIFF per city core and peripheral tile (25-m cells): removal year, Sentinel-1 confirmation, informal-settlement label and probability, removal event |
 | `rbeb_events_v1.0.csv.gz` | 66,868 removal events with size, year, label, correction weights, nearness to transport and water, and centroid coordinates |
 | `DATA_README.md` | What each band and column means |
 
@@ -115,7 +113,3 @@ If you use this code or data, please cite the paper (full reference to follow) a
 ## Licence
 
 Code: MIT Licence (see `LICENSE`). Data in the release: CC BY 4.0. The input datasets keep their own licences.
-
-## Contact
-
-Tao Yang, School of Architecture, Tsinghua University (yangtao128@tsinghua.edu.cn)

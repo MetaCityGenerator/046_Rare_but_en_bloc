@@ -1,7 +1,7 @@
 """Release files: per-unit GeoTIFF maps of removal and labels, and the table of removal events with coordinates.
 
 Writes release/ (not tracked by git; upload its files as assets of a GitHub release):
-  rbeb_maps_v<version>.zip       one GeoTIFF per core or peripheral tile (25-m cells, local UTM zone), 6 bands
+  rbeb_maps_v<version>_<region>.zip  one GeoTIFF per core or peripheral tile (25-m cells, local UTM zone), 6 bands
   rbeb_events_v<version>.csv.gz  one row per removal event, with its centroid in WGS84
   DATA_README.md                 what each band and column means
 """
@@ -9,9 +9,11 @@ import zipfile, gzip, shutil
 from pathlib import Path
 import numpy as np
 import pandas as pd
-from .common import cities, tiles, city_dir, grid_for, data_dir, log
+from .common import cities, tiles, city_dir, grid_for, data_dir, log, parent
 from .analysis import label3d, YRS
 
+REGION_SLUG = {'Sub-Saharan Africa': 'sub_saharan_africa', 'North Africa': 'north_africa', 'South Asia': 'south_asia',
+               'Southeast Asia': 'southeast_asia', 'Latin America': 'latin_america'}
 BANDS = ['class', 'removal_year', 's1_confirmation', 'informal', 'informal_probability', 'event_id']
 DESC = {
     'class': 'Building-map trajectory 2016-2023: 0 never built, 1 built throughout, 2 new building, 3 removed and still empty, '
@@ -78,9 +80,14 @@ def run(version='1.0'):
     E['lon'] = E.lon.round(6); E['lat'] = E.lat.round(6)
     with gzip.open(rel / f'rbeb_events_v{version}.csv.gz', 'wt', newline='') as fh:
         E.to_csv(fh, index=False, float_format='%.6g')
-    zp = rel / f'rbeb_maps_v{version}.zip'
-    with zipfile.ZipFile(zp, 'w', zipfile.ZIP_STORED) as z:     # GeoTIFFs are already compressed
-        for f in sorted(tifdir.glob('*.tif')): z.write(f, f'maps/{f.name}')
+    # one zip per region keeps each file small enough to download and upload easily
+    region = cities().set_index('slug').region.to_dict()
+    for old in rel.glob('rbeb_maps_v*.zip'): old.unlink()
+    for reg in sorted(set(region.values())):
+        zp = rel / f'rbeb_maps_v{version}_{REGION_SLUG[reg]}.zip'
+        with zipfile.ZipFile(zp, 'w', zipfile.ZIP_STORED) as z:     # GeoTIFFs are already compressed
+            for f in sorted(tifdir.glob('*.tif')):
+                if region[parent(f.stem)] == reg: z.write(f, f'maps/{f.name}')
     shutil.rmtree(tifdir)
     (rel / 'DATA_README.md').write_text(readme(version, len(E)), encoding='utf-8')
     log('release written to', rel)
@@ -93,9 +100,9 @@ def readme(version, n_events):
 Files that go with the paper "Rare but en bloc: building removal in informal settlements of Global South cities".
 All are made by `python run.py release` from the outputs of the full pipeline.
 
-## rbeb_maps_v{version}.zip
+## rbeb_maps_v{version}_<region>.zip
 
-One GeoTIFF per analysis unit: the 50 city cores (20 x 20 km, file named after the city, e.g. `lagos.tif`) and the
+Five zip files, one per region. They hold one GeoTIFF per analysis unit: the 50 city cores (20 x 20 km, file named after the city, e.g. `lagos.tif`) and the
 163 sampled peripheral tiles (10 x 10 km, e.g. `lagos__t-1_2.tif`; positions in `tiles.csv`). Cells are 25 m,
 in the local UTM zone of each city. All bands are 16-bit integers.
 
